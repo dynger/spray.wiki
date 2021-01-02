@@ -5,3 +5,4 @@ Features:
 * Spray cans are used to spray like in paint
 * Stencils can be assigned a color, but there must be a spray can with that color in the inventory
 * Inventory space is unlimited
+* New stencils can be obtained from NPCs or designed by the player. One NPC who gives away stencils is called Ursula Stencil
