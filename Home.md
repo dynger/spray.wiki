@@ -6,3 +6,4 @@ Features:
 * Stencils can be assigned a color, but there must be a spray can with that color in the inventory
 * Inventory space is unlimited
 * New stencils can be obtained from NPCs or designed by the player. One NPC who gives away stencils is called Ursula Stencil
+* All textures used for stencils must be cropped to fit the image size exactly (no empty space at borders of image). This is for easier calculation of bounding box for combined textures.
