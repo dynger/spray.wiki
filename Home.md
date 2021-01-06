@@ -8,3 +8,10 @@ Features:
 * New stencils can be obtained from NPCs or designed by the player. One NPC who gives away stencils is called Ursula Stencil
 * All textures used for stencils must be cropped to fit the image size exactly (no empty space at borders of image). This is for easier calculation of bounding box for combined textures.
 * Delüxe item: growing stencil - a stencil that expands after applying it. For example, a tree or a vine or something
+
+Stuff to decide:
+
+Regarding normal sprays:
+
+* Radius of spray
+* What class is it? Is it a sprite? Is it a path (curve,..)?
